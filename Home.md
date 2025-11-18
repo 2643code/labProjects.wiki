@@ -11,6 +11,7 @@ Once the new VM has been created, turn it off and switch the setting to UEFI.
 
 ### Issue 1
 The system files were not loading and repeatedly gave an error screen. 
+![alt](url)
 
 ### Solution 1
 After increasing the RAM to a little over the recommended amount, it booted up properly. 
